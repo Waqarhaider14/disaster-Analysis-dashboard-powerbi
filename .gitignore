@@ -1,2 +1,8 @@
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+# Excel temporary lock files
+~$*
+
+# Jupyter
+.ipynb_checkpoints/
