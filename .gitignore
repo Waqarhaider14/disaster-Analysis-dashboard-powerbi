@@ -3,6 +3,3 @@
 
 # Excel temporary lock files
 ~$*
-
-# Jupyter
-.ipynb_checkpoints/
