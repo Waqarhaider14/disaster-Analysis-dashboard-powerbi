@@ -27,7 +27,7 @@ Raw CSV files  →  Cleaning  →  Cleaned CSV files  →  PostgreSQL warehouse 
 ```
 ├── data/
 │   ├── raw/                  # Original CSV files (one per disaster type)
-│   └── processed/            # Cleaned CSV files + Excel workbook
+│   └── processed/            # Cleaned CSV files (one per disaster type)
 ├── Warehouse/                # SQL scripts, numbered in the order they run
 ├── Power BI Dashboard/       # Power BI project (open the .pbip file)
 ├── images/                   # Dashboard, data model and ERD screenshots
